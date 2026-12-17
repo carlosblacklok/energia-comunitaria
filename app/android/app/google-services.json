@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "54386351824",
+    "project_id": "energia-comunitaria",
+    "storage_bucket": "energia-comunitaria.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:54386351824:android:cab35a4c996896639388d5",
+        "android_client_info": {
+          "package_name": "com.example.energia_comunitaria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtZyDRcg_5hbnc8uboh1TcPY4aOCuH3uA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
